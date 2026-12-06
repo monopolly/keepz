@@ -14,7 +14,7 @@ const (
 	OrderStatusProcessing           OrderStatus = "PROCESSING"
 	OrderStatusSuccess              OrderStatus = "SUCCESS"
 	OrderStatusFailed               OrderStatus = "FAILED"
-	OrderStatusCanceled             OrderStatus = "CANCELED"
+	OrderStatusCanceled             OrderStatus = "CANCELLED" // observed from prod CancelOrder, 2026-12
 	OrderStatusExpired              OrderStatus = "EXPIRED"
 	OrderStatusRefundRequested      OrderStatus = "REFUND_REQUESTED"
 	OrderStatusPartiallyRefunded    OrderStatus = "PARTIALLY_REFUNDED"
